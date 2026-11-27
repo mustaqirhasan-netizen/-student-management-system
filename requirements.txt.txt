@@ -1,0 +1,8 @@
+
+Pillow
+mysql-connector-python
+ttkthemes
+PyMySQL
+pandas
+fpdf2
+tkcalendar
